@@ -1,0 +1,188 @@
+[
+	{
+		"id": 56,
+		"name": "Sports & Outdoor",
+		"children": [
+			{ "id": 71, "name": "Airsoft" },
+			{ "id": 550, "name": "Climbing" },
+			{ "id": 114, "name": "Cycling" },
+			{ "id": 962, "name": "Fishing" },
+			{ "id": 342, "name": "Outdoor" },
+			{ "id": 551, "name": "Snowboards, Skateboards & Skate" },
+			{ "id": 69, "name": "Sport" }
+		]
+	},
+	{
+		"id": 57,
+		"name": "Home & Garden",
+		"children": [
+			{ "id": 70, "name": "Bathroom" },
+			{ "id": 365, "name": "Beauty and well-being" },
+			{ "id": 383, "name": "Festivities" },
+			{ "id": 631, "name": "Furniture" },
+			{ "id": 150, "name": "Garden" },
+			{ "id": 335, "name": "Homeware" },
+			{ "id": 775, "name": "IKEA - Democratic Design Challenge" },
+			{ "id": 66, "name": "Kitchen & Dining" },
+			{ "id": 336, "name": "Lighting" },
+			{ "id": 149, "name": "Office" },
+			{ "id": 637, "name": "Pets" },
+			{ "id": 483, "name": "SEB" },
+			{ "id": 632, "name": "Trophies" },
+			{ "id": 320, "name": "Upcycling" },
+			{ "id": 252, "name": "Workshop & Tools" }
+		]
+	},
+	{
+		"id": 58,
+		"name": "Fashion & Accessories",
+		"children": [
+			{ "id": 143, "name": "Bags & Cases" },
+			{ "id": 169, "name": "Clothes" },
+			{ "id": 140, "name": "Footwear" },
+			{ "id": 147, "name": "Glasses" },
+			{ "id": 357, "name": "Keyrings" }
+		]
+	},
+	{
+		"id": 59,
+		"name": "Gadgets & Electronics",
+		"children": [
+			{ "id": 943, "name": "Arduino, Raspberry & DIY" },
+			{ "id": 328, "name": "Audio" },
+			{ "id": 113, "name": "Cameras & Photography" },
+			{ "id": 329, "name": "Computer" },
+			{ "id": 360, "name": "Drones, Helicopters & Planes" },
+			{ "id": 363, "name": "eCigarettes" },
+			{ "id": 94, "name": "Phones & Tablets" },
+			{ "id": 393, "name": "Robotics" },
+			{ "id": 941, "name": "Smart Home" },
+			{ "id": 507, "name": "Video Games & VR Accessories" },
+			{ "id": 275, "name": "Wearable Tech" }
+		]
+	},
+	{
+		"id": 60,
+		"name": "Toys & Games",
+		"children": [
+			{ "id": 462, "name": "Articulated" },
+			{ "id": 1309, "name": "Cuties" },
+			{ "id": 1308, "name": "Marbles" },
+			{ "id": 1307, "name": "Mechanical Marvels" },
+			{ "id": 100, "name": "Puzzles & Games" },
+			{ "id": 529, "name": "Scaled Models" }
+		]
+	},
+	{
+		"id": 86,
+		"name": "Education",
+		"children": [
+			{ "id": 166, "name": "Art" },
+			{ "id": 154, "name": "Biology" },
+			{ "id": 162, "name": "Chemistry" },
+			{ "id": 953, "name": "Design & Technology" },
+			{ "id": 109, "name": "Education Architecture" },
+			{ "id": 970, "name": "Elementary Schools" },
+			{ "id": 164, "name": "Geography" },
+			{ "id": 972, "name": "High Schools" },
+			{ "id": 344, "name": "History" },
+			{ "id": 969, "name": "Kindergartens" },
+			{ "id": 163, "name": "Mathematics" },
+			{ "id": 971, "name": "Middle Schools" },
+			{ "id": 68, "name": "Music & Instruments" },
+			{ "id": 165, "name": "Physics" },
+			{ "id": 973, "name": "University" }
+		]
+	},
+	{
+		"id": 88,
+		"name": "Spare Parts",
+		"children": [
+			{ "id": 831, "name": "Battery Covers" },
+			{ "id": 452, "name": "Bearings" },
+			{ "id": 902, "name": "Cars & Other Vehicles" },
+			{ "id": 502, "name": "Computers & Electronics" },
+			{ "id": 830, "name": "DIY / Gardening Tools" },
+			{ "id": 445, "name": "Ikea" },
+			{ "id": 823, "name": "Kitchen Appliances" },
+			{ "id": 832, "name": "Photography" },
+			{ "id": 829, "name": "Vacuum Cleaners / Floor care" },
+			{ "id": 828, "name": "Washing Machines / Dryers" }
+		]
+	},
+	{
+		"id": 104,
+		"name": "Fan Art",
+		"children": [
+			{ "id": 67, "name": "Action Figures" },
+			{ "id": 957, "name": "Adventure Time" },
+			{ "id": 927, "name": "Angry Birds" },
+			{ "id": 1159, "name": "Apex Legends" },
+			{ "id": 533, "name": "Bethesda" },
+			{ "id": 1145, "name": "Busts" },
+			{ "id": 355, "name": "Celebrities" },
+			{ "id": 541, "name": "Destiny" },
+			{ "id": 435, "name": "Doom" },
+			{ "id": 532, "name": "Fallout" },
+			{ "id": 733, "name": "Game Of Thrones" },
+			{ "id": 442, "name": "Hearthpwn Contest" },
+			{ "id": 537, "name": "Hearthstone" },
+			{ "id": 105, "name": "Logos" },
+			{ "id": 538, "name": "Minecraft" },
+			{ "id": 539, "name": "Monster Hunter" },
+			{ "id": 544, "name": "Other fan art" },
+			{ "id": 536, "name": "Overwatch" },
+			{ "id": 496, "name": "Pokemon" },
+			{ "id": 543, "name": "Valiant" },
+			{ "id": 540, "name": "Vikings" }
+		]
+	},
+	{
+		"id": 112,
+		"name": "Scan the World",
+		"children": [
+			{ "id": 176, "name": "Africa" },
+			{ "id": 137, "name": "All" },
+			{ "id": 228, "name": "Asia" },
+			{ "id": 553, "name": "Australia" },
+			{ "id": 772, "name": "Brain Catalogue" },
+			{ "id": 1012, "name": "Embodi3D" },
+			{ "id": 177, "name": "Europe" },
+			{ "id": 178, "name": "North America" },
+			{ "id": 1129, "name": "Oceania" },
+			{ "id": 731, "name": "Private Collection" },
+			{ "id": 131, "name": "South America" }
+		]
+	},
+	{
+		"id": 119,
+		"name": "Props & Cosplay",
+		"children": [
+			{ "id": 340, "name": "Cosplay Accessories" },
+			{ "id": 542, "name": "Light Swords" },
+			{ "id": 155, "name": "Masks and Helmets" },
+			{ "id": 156, "name": "Replica Guns" },
+			{ "id": 304, "name": "Replica Swords & Knives" }
+		]
+	},
+	{
+		"id": 120,
+		"name": "RC Cars",
+		"children": [
+			{ "id": 1282, "name": "Accessories Exterior" },
+			{ "id": 1283, "name": "Accessories Interior" },
+			{ "id": 1291, "name": "Accessories Spare Parts" },
+			{ "id": 1274, "name": "Buggy" },
+			{ "id": 1273, "name": "Crawler" },
+			{ "id": 1292, "name": "Drag Racing" },
+			{ "id": 1275, "name": "Drifting" },
+			{ "id": 1276, "name": "Monster Truck" },
+			{ "id": 1278, "name": "Scale 1:10" },
+			{ "id": 1279, "name": "Scale 1:14" },
+			{ "id": 1280, "name": "Scale 1:16" },
+			{ "id": 1281, "name": "Scale 1:24" },
+			{ "id": 1299, "name": "Scale 1:6" },
+			{ "id": 1277, "name": "Scale 1:8" }
+		]
+	}
+]

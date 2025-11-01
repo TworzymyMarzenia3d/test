@@ -1,0 +1,296 @@
+[
+	{
+		"name": "Art",
+		"children": [
+			{
+				"name": "Fan Art"
+			},
+			{
+				"name": "Sculptures & busts"
+			},
+			{
+				"name": "Animals & creatures"
+			},
+			{
+				"name": "People"
+			},
+			{
+				"name": "2D art & lithophanes"
+			},
+			{
+				"name": "Low Poly"
+			},
+			{
+				"name": "Signs & logos"
+			},
+			{
+				"name": "Scans & Replicas"
+			},
+			{
+				"name": "Math Art"
+			},
+			{
+				"name": "Art tools"
+			},
+			{
+				"name": "Coins"
+			}
+		]
+	},
+	{
+		"name": "Fashion",
+		"children": [
+			{
+				"name": "Cosplay & props"
+			},
+			{
+				"name": "Masks"
+			},
+			{
+				"name": "Shoes"
+			},
+			{
+				"name": "Glasses"
+			},
+			{
+				"name": "Wallets"
+			}
+		]
+	},
+	{
+		"name": "Jewelry",
+		"children": [
+			{
+				"name": "Keychains"
+			},
+			{
+				"name": "Earrings"
+			},
+			{
+				"name": "Bracelets"
+			},
+			{
+				"name": "Necklaces"
+			},
+			{
+				"name": "Rings"
+			},
+			{
+				"name": "Brooches & badges"
+			},
+			{
+				"name": "Cufflinks"
+			}
+		]
+	},
+	{
+		"name": "Home",
+		"children": [
+			{
+				"name": "Office"
+			},
+			{
+				"name": "Kitchen"
+			},
+			{
+				"name": "Bathroom"
+			},
+			{
+				"name": "Outdoor & garden"
+			},
+			{
+				"name": "Furniture"
+			},
+			{
+				"name": "Home decor"
+			},
+			{
+				"name": "Lamps"
+			},
+			{
+				"name": "Vases"
+			},
+			{
+				"name": "Pets"
+			},
+			{
+				"name": "Planters"
+			},
+			{
+				"name": "Cookie cutters"
+			},
+			{
+				"name": "Food & drink"
+			},
+			{
+				"name": "Molds"
+			},
+			{
+				"name": "Wall mounted"
+			},
+			{
+				"name": "Piggy banks"
+			},
+			{
+				"name": "Household supplies"
+			}
+		]
+	},
+	{
+		"name": "Architecture",
+		"children": [
+			{
+				"name": "Houses & buildings"
+			},
+			{
+				"name": "Castles"
+			},
+			{
+				"name": "Famous monuments"
+			},
+			{
+				"name": "Landscapes"
+			},
+			{
+				"name": "Maps"
+			}
+		]
+	},
+	{
+		"name": "Gadget",
+		"children": [
+			{
+				"name": "Phones & tablets"
+			},
+			{
+				"name": "Consoles & video games"
+			},
+			{
+				"name": "Computers"
+			},
+			{
+				"name": "Electronics"
+			},
+			{
+				"name": "Robots"
+			},
+			{
+				"name": "Drones"
+			},
+			{
+				"name": "Vehicles accessories"
+			},
+			{
+				"name": "Clocks & watches"
+			},
+			{
+				"name": "Audio & music"
+			},
+			{
+				"name": "Cameras & videos"
+			}
+		]
+	},
+	{
+		"name": "Game",
+		"children": [
+			{
+				"name": "RPG tabletop"
+			},
+			{
+				"name": "Action figures"
+			},
+			{
+				"name": "Auto & moto"
+			},
+			{
+				"name": "Toys"
+			},
+			{
+				"name": "RC vehicles"
+			},
+			{
+				"name": "Airsoft"
+			},
+			{
+				"name": "Trains"
+			},
+			{
+				"name": "Board games"
+			},
+			{
+				"name": "Brainteasers & puzzles"
+			},
+			{
+				"name": "Aircraft & space"
+			},
+			{
+				"name": "Mechanical toys"
+			},
+			{
+				"name": "Construction toys"
+			},
+			{
+				"name": "Boats & submarines"
+			},
+			{
+				"name": "Magic"
+			}
+		]
+	},
+	{
+		"name": "Tools",
+		"children": [
+			{
+				"name": "3D printing & accessories"
+			},
+			{
+				"name": "Spare parts"
+			},
+			{
+				"name": "Hand tools"
+			},
+			{
+				"name": "DIY"
+			},
+			{
+				"name": "Machine tools"
+			},
+			{
+				"name": "Tool holders & boxes"
+			}
+		]
+	},
+	{
+		"name": "Various",
+		"children": [
+			{
+				"name": "Seasonal & celebrations"
+			},
+			{
+				"name": "Sports & outdoor"
+			},
+			{
+				"name": "Prototyping"
+			},
+			{
+				"name": "Education"
+			},
+			{
+				"name": "Medical"
+			},
+			{
+				"name": "Dental"
+			},
+			{
+				"name": "Dioramas"
+			},
+			{
+				"name": "Books & reading"
+			},
+			{
+				"name": "Recycling & upcycling"
+			}
+		]
+	}
+]

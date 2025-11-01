@@ -1,0 +1,17 @@
+[
+	{ "name": "Różne", "id": 1 },
+	{ "name": "Druk 3D", "id": 2 },
+	{ "name": "Sztuka i repliki", "id": 3 },
+	{ "name": "Moda", "id": 4 },
+	{ "name": "Elektronika i gadżety", "id": 5 },
+	{ "name": "Dom i ogród", "id": 6 },
+	{ "name": "Sport", "id": 7 },
+	{ "name": "Nauka", "id": 8 },
+	{ "name": "Modele i budynki", "id": 9 },
+	{ "name": "Narzędzia i akcesoria", "id": 10 },
+	{ "name": "Gry i zabawki", "id": 11 },
+	{ "name": "Rekwizyty i cosplay", "id": 12 },
+	{ "name": "Biżuteria", "id": 13 },
+	{ "name": "Części zamienne", "id": 14 }
+
+]
